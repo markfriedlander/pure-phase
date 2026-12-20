@@ -147,7 +147,7 @@ Pure Phase collects nothing, transmits nothing, stores nothing on a server. All 
 
 User-facing support documentation is at https://markfriedlander.github.io/pure-phase/support.html.
 
-For questions or feedback: markfriedlander@yahoo.com
+For questions or feedback: appsbymarkf@gmail.com
 
 ## Status
 
