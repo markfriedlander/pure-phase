@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy · Pure Phase</title>
+<meta name="description" content="Pure Phase collects no data. Everything runs and stays on your device.">
+<link rel="icon" href="assets/favicon-32.png">
+<style>
+  :root {
+    --bg: #0a0705;
+    --surface: #17110c;
+    --text: #f0e7dd;
+    --muted: #9a8b7d;
+    --accent: #e8a23c;
+    --accent-glow: #f5c878;
+    --border: #291f17;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse 85% 55% at 50% 6%,
+                      rgba(232, 130, 60, 0.11) 0%,
+                      rgba(232, 130, 60, 0.00) 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+
+  main { max-width: 640px; margin: 0 auto; padding: 3.5rem 1.5rem 3rem; }
+
+  .brand {
+    display: flex; align-items: center; gap: 1rem;
+    padding-bottom: 1.5rem; margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-icon {
+    width: 56px; height: 56px; border-radius: 13px; overflow: hidden; flex-shrink: 0;
+    display: block;
+    box-shadow: 0 0 24px rgba(232, 130, 60, 0.20), 0 2px 8px rgba(0, 0, 0, 0.45);
+  }
+  .brand-icon img { width: 100%; height: 100%; display: block; }
+  .brand-text { flex: 1; }
+  .app-name { font-size: 0.95rem; color: var(--accent); letter-spacing: 0.04em; margin-bottom: 0.2rem; }
+  .app-name a { color: inherit; text-decoration: none; }
+  .app-name a:hover { color: var(--accent-glow); text-decoration: none; }
+  .page-title { font-size: 2rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.15; }
+
+  .doc p { margin-bottom: 1.3rem; }
+
+  h2 {
+    font-size: 0.8rem; font-weight: 600; color: var(--accent);
+    text-transform: uppercase; letter-spacing: 0.12em;
+    margin: 2.75rem 0 0.9rem;
+  }
+
+  a { color: var(--accent); text-decoration: none; transition: color 0.15s ease; }
+  a:hover { color: var(--accent-glow); text-decoration: underline; }
+
+  footer {
+    margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);
+    text-align: center; font-size: 0.9rem; color: var(--muted); line-height: 1.9;
+  }
+  footer a { color: var(--accent); }
+  footer .sep { color: var(--border); padding: 0 0.4rem; }
+</style>
+</head>
+<body>
+  <main>
+
+    <header class="brand">
+      <a class="brand-icon" href="index.html">
+        <img src="assets/purephase-icon-512.png" alt="Pure Phase icon">
+      </a>
+      <div class="brand-text">
+        <p class="app-name"><a href="index.html">Pure Phase</a></p>
+        <h1 class="page-title">Privacy</h1>
+      </div>
+    </header>
+
+    <div class="doc">
+      <p>Pure Phase does not collect, store, transmit, or share any personal data of any kind.</p>
+
+      <p>All session activity, including your chosen states, breath patterns, audio settings, and session-duration preferences, is stored exclusively on your device using Apple's standard local storage. Nothing leaves your device. There are no servers, no accounts, no analytics, no tracking, and no third-party SDKs.</p>
+
+      <p>The app does not access your camera, microphone, contacts, location, or health data. The flashlight (torch) feature accesses your device's camera hardware only to control the torch light. No image or video data is captured or processed.</p>
+
+      <p>Pure Phase is free, contains no advertising, and has no commercial relationship with any third party that would involve your data.</p>
+
+      <h2>Contact</h2>
+      <p>For questions or feedback:<br>
+      Mark Friedlander<br>
+      <a href="mailto:appsbymarkf@gmail.com">appsbymarkf@gmail.com</a></p>
+    </div>
+
+    <footer>
+      <a href="privacy.html">Privacy</a><span class="sep">·</span><a href="support.html">Support</a><span class="sep">·</span><a href="https://github.com/markfriedlander/pure-phase">Source</a><span class="sep">·</span><a href="index.html">Home</a><span class="sep">·</span>© 2026 <a href="https://markfriedlander.github.io/">Mark Friedlander</a>
+    </footer>
+
+  </main>
+</body>
+</html>

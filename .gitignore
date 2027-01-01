@@ -1,0 +1,58 @@
+# Public on GitHub: the app's code and project, the flashing test, the website
+# pages, README and LICENSE. Everything else is private. scripts/leak_check.sh
+# refuses a push that holds anything more.
+
+# Private, but saved: these live in Pure-Phase-private, through scripts/docs.sh
+/.purephase-docs-git/
+/*.md
+!/README.md
+/Docs/
+/scripts/*
+!/scripts/check_motion.sh
+!/scripts/check_motion.swift
+
+# Only on this Mac
+/.claude/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode build artifacts and per-user state
+build/
+DerivedData/
+**/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+*.swp
+*.swo
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# Local artifacts
+*.pem
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*-credentials*
+.env
+.env.*
+*.token
+secrets.json
+
+# Editor / OS junk
+*.log
+*~
+.idea/
+.vscode/
+
+*.mp4
